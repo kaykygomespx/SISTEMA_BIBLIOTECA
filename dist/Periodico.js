@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Periodico = void 0;
+const ItemAcervo_1 = require("./ItemAcervo");
+class Periodico extends ItemAcervo_1.ItemAcervo {
+    constructor(codigo, titulo) {
+        super(codigo, titulo);
+    }
+    prazoEmprestimoDias() {
+        return 3;
+    }
+}
+exports.Periodico = Periodico;
+//# sourceMappingURL=Periodico.js.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"UsuarioNaoEncontradoException.js","sourceRoot":"","sources":["../src/UsuarioNaoEncontradoException.ts"],"names":[],"mappings":";;;AACA,+DAA4D;AAE5D,mCAA2C,SAAQ,yCAAmB;IAElE,YAAY,SAAiB;QACzB,KAAK,CAAC,yBAAyB,SAAS,kBAAkB,CAAC,CAAC;QAC5D,IAAI,CAAC,IAAI,GAAG,+BAA+B,CAAC;IAChD,CAAC;CAEJ"}
